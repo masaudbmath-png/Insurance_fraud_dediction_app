@@ -1,0 +1,14 @@
+# Pinned to versions verified to install + train together.
+# xgboost 1.7.6 is used deliberately: the 2.x wheels pull a ~336 MB
+# NVIDIA dependency that fails on flaky networks / free tiers.
+# The tuned params (400 trees, depth 3, lr 0.03) are identical.
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+xgboost==1.7.6
+imbalanced-learn==0.12.4
+joblib==1.4.2
+streamlit==1.37.1
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
